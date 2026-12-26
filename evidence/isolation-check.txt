@@ -1,0 +1,10 @@
+Isolation check, 2026-12-25T17:24:07.896Z
+Ports: 4871
+This computer's network addresses: 192.0.2.10, 192.0.2.20, 2001:db8::1
+
+PASS  127.0.0.1:4871 answers (the lab is running)
+PASS  192.0.2.10:4871 refused on "wlp1s0"
+PASS  192.0.2.20:4871 refused on "tailscale0"
+PASS  [2001:db8::1]:4871 refused on "tailscale0"
+
+All checks passed: the lab answers only on this computer.
