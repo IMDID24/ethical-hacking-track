@@ -1,0 +1,3 @@
+2026-12-02 — Source review of practice-target/src/app.js, src/views.js and src/data.js
+Routes declared: GET /; GET /notices/:id; POST /notices/:id/comments; POST /notices; GET /search; GET /login; POST /login; GET /logout; GET /api/me; GET /api/notices/:id; GET /api/users/:id; PATCH /api/profile; GET /files; GET /admin/export; GET /go; GET /debug/config.
+This is source-only. None could be confirmed through a running server because Express is absent. See the workbook for audiences, inputs and test hypotheses.

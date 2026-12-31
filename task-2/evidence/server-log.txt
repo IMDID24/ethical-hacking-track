@@ -1,0 +1,8 @@
+login attempt { email: 'rohan.das@vidyanta.example', password: 'redacted' }
+login attempt { email: 'rohan.das@vidyanta.example', password: 'redacted' }
+login attempt { email: 'meera.iyer@vidyanta.example', password: 'redacted' }
+login attempt {
+  email: 'fatima.shaikh@vidyanta.example',
+  password: 'redacted'
+}
+

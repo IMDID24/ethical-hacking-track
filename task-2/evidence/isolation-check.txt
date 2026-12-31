@@ -1,0 +1,10 @@
+Isolation check, 2026-12-30T09:33:02.892Z
+Ports: 4871
+This computer's network addresses: [LAN address], [VPN address], [VPN IPv6 address]
+
+PASS  127.0.0.1:4871 answers (the lab is running)
+PASS  [LAN address]:4871 refused on "wlp1s0"
+PASS  [VPN address]:4871 refused on "tailscale0"
+PASS  [[VPN IPv6 address]]:4871 refused on "tailscale0"
+
+All checks passed: the lab answers only on this computer.

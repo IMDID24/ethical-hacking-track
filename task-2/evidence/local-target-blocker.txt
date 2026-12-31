@@ -1,0 +1,4 @@
+2026-12-02 — Local target startup attempt
+Command: npm start (in practice-target)
+Result: process exited before binding a port. Node v22.24.0 reported “Cannot find module 'express'” from practice-target/src/app.js.
+Consequences: isolation check, browser/curl observations, headers, cookie behavior, and nmap service/version could not be collected. The workbook marks the route list as source-only and all HTTP observations as unverified. No target scan was run.
