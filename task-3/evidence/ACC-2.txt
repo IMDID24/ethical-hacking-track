@@ -1,0 +1,4 @@
+ACC-2 role-only function reachable by lower role, GET /admin/export
+called logged in as rohan.das (student), status 200, example row:
+1,Portal Admin,adm***@vidyanta.example,admin,+91 01234 5***1
+Full CSV of all 4 users returned to a student account.

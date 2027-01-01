@@ -1,0 +1,3 @@
+HDR-1 security headers, compared on /, /api/me, /api/notices/1
+All three: X-Powered-By: Express (banner)
+All three missing: Content-Security-Policy, X-Content-Type-Options, frame protection (X-Frame-Options), Referrer-Policy

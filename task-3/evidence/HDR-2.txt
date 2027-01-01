@@ -1,0 +1,4 @@
+HDR-2 CORS, GET /api/me with Origin: https://example.org and a lab session cookie
+Access-Control-Allow-Origin: https://example.org
+Access-Control-Allow-Credentials: true
+Server reflects any Origin back as allowed, with credentials enabled

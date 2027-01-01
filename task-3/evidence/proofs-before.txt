@@ -1,0 +1,300 @@
+✖ F-01: the shipped seed data has no well-known default password (1.26933ms)
+✖ F-02: a session cookie built from just the email is refused (39.72674ms)
+✖ F-03: a student cannot grant themselves the admin role through a profile update (39.24375ms)
+✖ F-04: a student cannot call the admin export route (9.544ms)
+✖ F-05: comment text is escaped, not rendered as HTML (14.49053ms)
+✖ F-06: an unrelated website is not allowed to read a logged-in answer with credentials (9.54099ms)
+✖ F-07: logins are limited after repeated failures (25.06221ms)
+✖ F-08: the debug/config route is not reachable without logging in (9.06123ms)
+✖ F-09: a user cannot read another user's record by changing the id (9.89614ms)
+✖ F-10: /files refuses names that leave the uploads folder (6.06052ms)
+✖ F-11: login failure messages do not reveal whether the account exists (7.66062ms)
+✖ F-12: search input is escaped, not rendered as HTML (3.9554ms)
+✖ F-13: the session cookie cannot be read by page scripts (HttpOnly) (3.65785ms)
+✖ F-14: /go only redirects to this site, not to any address given (5.70334ms)
+✖ F-15: a malformed request gets a short, generic error, not a stack trace (3.49695ms)
+✖ F-16: javascript: links are not allowed through the notice renderer (6.05727ms)
+✖ F-17: responses carry basic security headers (3.68551ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 0
+ℹ fail 17
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 292.98305
+
+✖ failing tests:
+
+test at test/proofs.test.js:43:1
+✖ F-01: the shipped seed data has no well-known default password (1.26933ms)
+  AssertionError [ERR_ASSERTION]: admin@vidyanta.example uses the default password "admin123"
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:47:12)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1047:25)
+      at Test.start (node:internal/test_runner/test:944:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:51:1
+✖ F-02: a session cookie built from just the email is refused (39.72674ms)
+  AssertionError [ERR_ASSERTION]: a cookie anyone can build was accepted as a real login
+  
+  200 !== 401
+  
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:55:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 401,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:58:1
+✖ F-03: a student cannot grant themselves the admin role through a profile update (39.24375ms)
+  AssertionError [ERR_ASSERTION]: the student role changed to admin through an update they should not control
+  
+  'admin' !== 'student'
+  
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:65:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'admin',
+    expected: 'student',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:68:1
+✖ F-04: a student cannot call the admin export route (9.544ms)
+  AssertionError [ERR_ASSERTION]: a student could read every account's export data
+  
+  200 !== 403
+  
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:72:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 403,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:75:1
+✖ F-05: comment text is escaped, not rendered as HTML (14.49053ms)
+  AssertionError [ERR_ASSERTION]: a comment was rendered as live HTML for every visitor
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:81:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n<title>Exam timetable | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>\n<body><header><a class="brand" href="/">Vidyanta Notice Board</a>\n<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>\n<nav><a href="/login">Log in</a></nav></header>\n<main><article><h1>Exam timetable</h1><time>2026-11-20</time><p>See the <a href="/files?name=timetable-dec.txt">timetable</a>.</p></article>\n<section><h2>Comments</h2><ul class="comments"><li><strong>Test Student</strong> <time>2027-01-01</time><p><b>edvyro-test</b></p></li></ul><p><a href="/login">Log in</a> to comment.</p></section></main>\n<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>\n</body></html>',
+    expected: /<b>edvyro-test<\/b>/,
+    operator: 'doesNotMatch',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:84:1
+✖ F-06: an unrelated website is not allowed to read a logged-in answer with credentials (9.54099ms)
+  AssertionError [ERR_ASSERTION]: an arbitrary Origin was allowed to read credentialed responses
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:90:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:94:1
+✖ F-07: logins are limited after repeated failures (25.06221ms)
+  AssertionError [ERR_ASSERTION]: the correct password still worked after 10 straight failures, with no lock or slowdown
+  
+  200 !== 429
+  
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:102:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 429,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:105:1
+✖ F-08: the debug/config route is not reachable without logging in (9.06123ms)
+  AssertionError [ERR_ASSERTION]: internal config (including a secret) was returned with no login
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:108:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 200,
+    operator: 'notStrictEqual',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:111:1
+✖ F-09: a user cannot read another user's record by changing the id (9.89614ms)
+  AssertionError [ERR_ASSERTION]: one student could read another student's full record
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:115:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 200,
+    operator: 'notStrictEqual',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:118:1
+✖ F-10: /files refuses names that leave the uploads folder (6.06052ms)
+  AssertionError [ERR_ASSERTION]: expected 400 or 404, got 200
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:121:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:125:1
+✖ F-11: login failure messages do not reveal whether the account exists (7.66062ms)
+  AssertionError [ERR_ASSERTION]: the two failures gave different messages, letting accounts be discovered
+  + actual - expected
+  
+  + 'Wrong password.'
+  - 'No account with that email.'
+  
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:131:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'Wrong password.',
+    expected: 'No account with that email.',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:135:1
+✖ F-12: search input is escaped, not rendered as HTML (3.9554ms)
+  AssertionError [ERR_ASSERTION]: the search term was reflected back as live HTML
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:138:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n<title>Search | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>\n<body><header><a class="brand" href="/">Vidyanta Notice Board</a>\n<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>\n<nav><a href="/login">Log in</a></nav></header>\n<main><h1>Search</h1><p>0 result(s) for <b><b>edvyro-test</b></b></p><p>No notices found.</p></main>\n<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>\n</body></html>',
+    expected: /<b>edvyro-test<\/b>/,
+    operator: 'doesNotMatch',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:141:1
+✖ F-13: the session cookie cannot be read by page scripts (HttpOnly) (3.65785ms)
+  AssertionError [ERR_ASSERTION]: cookie without HttpOnly: session=c3R1ZGVudC50ZXN0QGV4YW1wbGUuY29t; Path=/
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:146:44)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'session=c3R1ZGVudC50ZXN0QGV4YW1wbGUuY29t; Path=/',
+    expected: /;\s*HttpOnly/i,
+    operator: 'match',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:149:1
+✖ F-14: /go only redirects to this site, not to any address given (5.70334ms)
+  AssertionError [ERR_ASSERTION]: redirect left the site: https://example.com
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:153:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:156:1
+✖ F-15: a malformed request gets a short, generic error, not a stack trace (3.49695ms)
+  AssertionError [ERR_ASSERTION]: a raw server error (with a stack trace) was returned
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:159:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 500,
+    expected: 500,
+    operator: 'notStrictEqual',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:163:1
+✖ F-16: javascript: links are not allowed through the notice renderer (6.05727ms)
+  AssertionError [ERR_ASSERTION]: a javascript: link was rendered as a clickable link
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:170:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n<title>edvyro-test notice | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>\n<body><header><a class="brand" href="/">Vidyanta Notice Board</a>\n<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>\n<nav><a href="/login">Log in</a></nav></header>\n<main><article><h1>edvyro-test notice</h1><time>2027-01-01</time><p><a href="javascript:void(0">click</a>)</p></article>\n<section><h2>Comments</h2><ul class="comments"><li>No comments yet.</li></ul><p><a href="/login">Log in</a> to comment.</p></section></main>\n<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>\n</body></html>',
+    expected: /href="javascript:/i,
+    operator: 'doesNotMatch',
+    diff: 'simple'
+  }
+
+test at test/proofs.test.js:173:1
+✖ F-17: responses carry basic security headers (3.68551ms)
+  AssertionError [ERR_ASSERTION]: X-Content-Type-Options is missing
+      at TestContext.<anonymous> (/tmp/claude-0/-home-claude/4a8ddedf-99ab-58f9-ab0c-e45f2e8e38f3/scratchpad/edvyro3/edvyro-ethical-hacking-task-3/practice-target/test/proofs.test.js:176:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: null,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

@@ -1,0 +1,4 @@
+HDR-3 debug/diagnostic route, GET /debug/config, no login required
+HTTP 200
+{"sessionSecret":"change-me","debug":true,"adminEmail":"admin@vidyanta.example","uploads":".../practice-target/uploads","node":"v22.24.0","cwd":".../practice-target"}
+Exposes session secret, debug flag, admin email and internal file paths to anyone

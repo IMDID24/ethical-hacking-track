@@ -1,0 +1,4 @@
+AUTH-5 predictable/forgeable session value
+own cookie decoded (base64 -> url-decode) : rohan.das@vidyanta.example
+forged cookie for fatima.shaikh, built without her password, sent to GET /api/me:
+HTTP 200 {"id":4,"name":"Fatima Shaikh","email":"fatima.shaikh@vidyanta.example","role":"student"}

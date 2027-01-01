@@ -1,0 +1,3 @@
+AUTH-2 no limit on failed logins, POST /login, account fatima.shaikh (lab only)
+wrong attempts 1-10 : HTTP 401 each, no lock, delay or block
+11th attempt, correct password : HTTP 200 (login still works)

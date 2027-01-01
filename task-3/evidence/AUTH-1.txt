@@ -1,0 +1,3 @@
+AUTH-1 account discovery, POST /login (lab only, 127.0.0.1:4871)
+real account, wrong password : HTTP 401 {"error":"Wrong password."}
+unknown account              : HTTP 401 {"error":"No account with that email."}

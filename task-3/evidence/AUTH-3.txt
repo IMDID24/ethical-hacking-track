@@ -1,0 +1,3 @@
+AUTH-3 default admin password
+written in : practice-target/src/data.js line 5 (admin@vidyanta.example)
+one login with it : HTTP 200 {"id":1,"name":"Portal Admin","role":"admin"}

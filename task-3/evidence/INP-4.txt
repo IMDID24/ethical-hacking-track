@@ -1,0 +1,3 @@
+INP-4 link scheme in rich text, faculty notice body: [click](javascript:void(0))
+rendered: <a href="javascript:void(0">click</a>
+javascript: scheme passed through unfiltered by vendor/markdown-lite

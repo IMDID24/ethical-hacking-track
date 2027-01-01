@@ -1,0 +1,3 @@
+ACC-1 IDOR, GET /api/users/:id, logged in as rohan.das (id 3)
+requested id 4 (fatima.shaikh), own account otherwise:
+HTTP 200 {"id":4,"name":"Fatima Shaikh","email":"fat***@vidyanta.example","role":"student","phone":"+91 01234 5***4"}

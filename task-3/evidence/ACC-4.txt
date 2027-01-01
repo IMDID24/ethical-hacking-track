@@ -1,0 +1,3 @@
+ACC-4 open redirect, GET /go?to=https://example.com
+HTTP/1.1 302 Found
+Location: https://example.com

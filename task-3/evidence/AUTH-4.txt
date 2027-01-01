@@ -1,0 +1,3 @@
+AUTH-4 session cookie flags, POST /login (lab account rohan.das)
+Set-Cookie: session=cm9o...U%3D; Path=/
+Missing: HttpOnly, SameSite, Secure, Max-Age/Expires

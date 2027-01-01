@@ -1,0 +1,16 @@
+INP-5 malformed input / error leakage
+
+1) malformed JSON to POST /notices:
+HTTP 500
+SyntaxError: Expected ',' or '}' after property value in JSON at position 18 (line 1 column 19)
+    at JSON.parse (<anonymous>)
+    at .../node_modules/body-parser/lib/types/json.js:93:21
+    ...full Node stack trace with local file paths
+
+2) GET /api/notices/9999 (id that does not exist):
+HTTP 500
+TypeError: Cannot read properties of undefined (reading 'body')
+    at .../src/app.js:114:50
+    ...full Node stack trace with local file paths
+
+Both leak internal file paths and a stack trace instead of a short generic error.

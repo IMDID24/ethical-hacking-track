@@ -1,0 +1,4 @@
+INP-2 stored output, POST /notices/1/comments (logged in as rohan.das), text=<b>edvyro-test</b>
+GET /notices/1 afterwards (no login needed to view):
+<li><strong>Rohan Das</strong> <time>2027-01-01</time><p><b>edvyro-test</b></p></li>
+marker rendered as literal bold HTML; author/time fields are escaped, comment text is not
